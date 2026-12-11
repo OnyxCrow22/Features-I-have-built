@@ -1,2 +1,3 @@
-10:59_Hampden Park to Moulsecoomb_7 minutes
-10:02_Moulsecoomb to Hampden Park_19 minutes
+09:59_Hampden Park to Moulsecoomb_5 minutes
+10:59_Hampden Park to Moulsecoomb_Cancelled
+10:02_Moulsecoomb to Hampden Park_Cancelled
